@@ -12,10 +12,10 @@ PROJECT MESH BY FACE:
 
 5 - Colour Mesh with texture (Bonus)
 
-6 - Apply haircut styles with Refinery (Bonus)
+6 - Apply haircut styles with Refinery (Bonus)(mauro?)
 
 7 - Low-poly mesh or smooth surface (Bonus)
 
 8 - Get Mesh to Revit
 
-9 - Tweet results (Bonus)
+9 - Tweet results (Bonus)(mauro)
