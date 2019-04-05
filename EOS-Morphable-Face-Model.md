@@ -8,4 +8,4 @@ https://github.com/patrikhuber/eos
 
 install eos-py
 
-**NO DEPENDACIES**
+**NO DEPENDENCIES**
