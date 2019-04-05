@@ -15,7 +15,7 @@ pip3 install torchvision
 pip install face-alignment
 
 
-DEPENDENCIES (automatically installed with pip, if packaged in a portable library need to be prepared)
+**DEPENDENCIES (automatically installed with pip, if packaged in a portable library need to be prepared)**
 
 torch
 
