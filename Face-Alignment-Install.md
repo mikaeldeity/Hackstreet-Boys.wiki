@@ -8,3 +8,35 @@ pip3 install torchvision
 **Install Face Alignment:**
 
 pip install face-alignment
+
+
+DEPENDENCIES (automatically installed with pip, if packaged in a portable library need to be prepared)
+
+torch
+
+torchvision
+
+pillow
+
+numpy
+
+six
+
+opencv-python
+
+tqdm
+
+scikit-image
+
+scipy
+
+PyWavelets
+
+imageio
+
+networkx
+
+decorator
+
+face-alignment
+
