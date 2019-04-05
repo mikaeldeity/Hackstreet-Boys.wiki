@@ -2,7 +2,7 @@ Welcome to the Hackstreet-Boys wiki!
 
 PROJECT MESH BY FACE:
 
-1 - Get Picture from Webcam
+1 - Get Picture from Webcam - OLLIE working on UI NodeModel Node with live webcam
 
 2 - Generate Face pts file
 
