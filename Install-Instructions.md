@@ -18,6 +18,8 @@ eos
 
 run **InstallPythonLibs.bat** to install dependencies
 
+copy MeshToFace.dyf to your Dynamo Packages folder _AppData\Roaming\Dynamo\Dynamo Core\2.0\packages_
+
 ***
 
 manual install:
