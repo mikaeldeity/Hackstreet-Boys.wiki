@@ -1,6 +1,6 @@
 ### INSTALL
 
-Face to Mesh requires to be installed:
+**Face to Mesh requires to be installed:**
 
 Dynamo 2.0+
 
