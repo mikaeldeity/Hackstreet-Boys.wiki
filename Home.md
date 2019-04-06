@@ -12,4 +12,6 @@ Welcome to the Hackstreet-Boys wiki!
 
 6 - Colour Mesh using picture
 
-7 - Tweet results
+7 - Generate cool gifs
+
+8 - Tweet results
