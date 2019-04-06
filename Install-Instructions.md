@@ -4,7 +4,9 @@ Face to Mesh requires to be installed:
 
 Dynamo 2.0+
 
-Python 3.5+
+IronPython 2.7 _in C:\Program Files (x86)\IronPython 2.7_
+
+Python 3.7 _in C:\Python37_
 
 Face-Align
 
@@ -12,7 +14,11 @@ eos
 
 **Copy contents of release folder in your user AppData/Local folder**
 
+run **InstallPythonLibs.bat** to install dependencies
+
 ***
+
+manual install:
 
 **### EOS Install**
 
