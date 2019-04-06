@@ -4,6 +4,8 @@ Face to Mesh requires to be installed:
 
 Dynamo 2.0+
 
+MeshToolkit _from Dynamo Package Manager_
+
 IronPython 2.7 _in C:\Program Files (x86)\IronPython 2.7_
 
 Python 3.7 _in C:\Python37_
