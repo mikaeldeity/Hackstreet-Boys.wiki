@@ -10,6 +10,8 @@ Face-Align
 
 eos
 
+**Copy contents of release folder in your user AppData/Local folder**
+
 ***
 
 **### EOS Install**
