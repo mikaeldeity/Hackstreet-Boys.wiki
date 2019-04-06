@@ -22,7 +22,7 @@ https://github.com/patrikhuber/eos
 
 **Install EOS**
 
-install eos-py
+pip install eos-py
 
 **NO DEPENDENCIES**
 
